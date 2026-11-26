@@ -11,6 +11,8 @@ no input read from anywhere. The entry text is a single fixed line.
 import os
 import sys
 
+# Gate pick (e), 13/15: three real HTTP codes as the lucky numbers, and the
+# punchline is a colour only an engineer would call lucky — a passing build.
 LINE = "Lucky numbers: 404, 500, 200. Lucky color: the green of a passing build."
 
 
